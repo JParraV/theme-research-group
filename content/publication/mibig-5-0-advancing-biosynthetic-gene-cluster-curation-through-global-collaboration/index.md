@@ -8,7 +8,7 @@ authors:
   - Kai Blin
   - Arjan Draisma
   - Barbara R Terlouw
-  - ...
+  - ..
   - Jonathan Parra Villalobos
   - ...
   - Roger G Linington
