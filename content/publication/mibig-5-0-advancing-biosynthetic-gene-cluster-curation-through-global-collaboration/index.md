@@ -17,6 +17,7 @@ authors:
   - Tilmann Weber⁠
   - Marnix H Medema⁠
 doi: https://doi.org/10.1093/nar/gkag1161
+publication: Nucleic Acids Research, gkag1161
 abstract: Natural products, also known as specialized metabolites or secondary
   metabolites, often confer a competitive advantage to the producing organism
   through specific and potent biological activities. The biosynthesis of these
